@@ -1,0 +1,2 @@
+# Impede o Windows de trocar o fim de linha do script de Linux, o que faria ele falhar.
+*.sh text eol=lf
